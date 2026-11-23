@@ -1,0 +1,17 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+bool ok (long long b){
+    return b*b >= 50;
+}
+
+int main(){
+    long long x = -1;
+
+for (long long b = 1e9; b >= 1; b /= 2) {
+    while (!ok(x + b)) x += b;
+}
+long long ans = x + 1;
+cout<<ans;
+
+}
